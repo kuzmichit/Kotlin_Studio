@@ -1,6 +1,14 @@
-//import Funzioni_anonimi
-
 fun main() {
-    show(sum(2,3))
-    myMath(5, 6, ::sum)
+ //   myMath(5, 6, ::sum)
+
+ /*   val bob = Person("Bob", 23)
+    val res = bob.name + bob.age
+*/
+    val x = CalcPotenza(4)
+    x.pow()
+    println(x.result)
+    x.base = 5
+    x.pow()
+
+    println(x.result)
 }
