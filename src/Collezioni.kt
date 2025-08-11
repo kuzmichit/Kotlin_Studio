@@ -1,13 +1,18 @@
 fun main() {
-    val arr: MutableList<Int> = mutableListOf()
+ /*   val arr: MutableList<Int> = mutableListOf()
     for (i in 1..100) arr.add(i)
     val newArray = owen(arr)
-//    for (i in newArray) println(i)
+   for (i in newArray) println(i)
 
     val sortedList = sortByFirstLetter(nameList)
     for (str in sortedList) println(str)
-    println(sortedList.size)
+    println(sortedList.size)*/
+
+val sortedList = mRange.filter(  {elem -> elem % 3 == 0 || elem % 5 == 0} ).map { it * it }.sortedDescending().map { it.toString() }
+    println(sortedList)
+    for (i in mRange) println(i)
 }
+
 
 
 fun owen(arr: List<Int>): List<Int> {
@@ -32,3 +37,6 @@ val nameList: List<String> = listOf(
     "Matteo",
     "bob"
 )
+
+val mRange = (1..20).map { (it * Math.random()).toInt() }.filter { it != 0 }.toList()
+
